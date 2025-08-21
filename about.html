@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - GA4 Test Site</title>
+  <!-- Replace G-XXXXXXXXXXXX with your GA4 Measurement ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q2XHJG7YGS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Q2XHJG7YGS', { 'send_page_view': true });
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>About</h1>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./about.html">About</a>
+      <a href="https://www.google.com" target="_blank" rel="noopener">Outbound Link (Google)</a>
+    </nav>
+  </header>
+
+  <main>
+    <p>This is a simple page to test GA4 navigation and page_view events.</p>
+  </main>
+
+  <footer>
+    <small>© 2025 Your Name</small>
+  </footer>
+</body>
+</html>

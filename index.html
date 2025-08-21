@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GA4 Test Site</title>
+  <!-- Replace G-XXXXXXXXXXXX with your GA4 Measurement ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q2XHJG7YGS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Tip: you can turn on debug_mode by setting { 'debug_mode': true }
+    gtag('config', 'G-Q2XHJG7YGS', { 'send_page_view': true });
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Welcome to Your GA4 Test Site</h1>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./about.html">About</a>
+      <a href="https://www.google.com" target="_blank" rel="noopener">Outbound Link (Google)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Try Some Events</h2>
+      <button id="demoButton">Click Me</button>
+
+      <form id="demoForm" style="margin-top:1rem;">
+        <label>
+          Email:
+          <input type="email" name="email" required />
+        </label>
+        <button type="submit">Submit</button>
+      </form>
+
+      <p style="margin-top:1rem;">
+        Scroll down a bit and test <em>Enhanced Measurement</em> (page_view, scroll, outbound_click, file_download).
+      </p>
+
+      <a href="sample.pdf" download>Download a sample file</a>
+    </section>
+
+    <section style="height:1200px;">
+      <h3>Long content to test scroll events</h3>
+      <p>Keep scrolling to trigger the scroll event (if Enhanced Measurement is on).</p>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2025 Your Name</small>
+  </footer>
+
+  <script src="events.js"></script>
+</body>
+</html>
